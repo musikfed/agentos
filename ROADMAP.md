@@ -4,6 +4,8 @@
 - [x] Интерактивный исходный HTML: 9 вкладок, 11 локалей навигации (ru/en/zh/de/hi/fr/fi/ko/ja/it/be), технические подписи преимущественно EN/RU.
 - [x] Preview server, uv/venv и Docker Compose. Не исполнитель агента.
 - [ ] Проверить оба запуска на чистой Ubuntu; полный перевод интерфейса, accessibility, mobile; затем FastAPI, SQLite migrations, API schema.
+- [x] Отдельное демо-меню настроенного агента: 4 синтетических сценария, пошаговый журнал, подтверждение/отказ действия, условный счётчик токенов, сброс. Без сети, модели и реальных данных.
+- [ ] Расширить демо при появлении проверенных функций; полный перевод демо на 11 языков. Название продукта на витрине — только AgentOS, без названия лаборатории как фирмы.
 ## A1 — Agent Core
 - [ ] Project ID, task ID, trace, idempotency, durable queue, lease/ACK, bounded retry, cancellation, DLQ.
 - [ ] Plan → select tool → policy check → approval → execute → verify → result. Детерминированные задачи выполняют обычные алгоритмы; LLM только где нужна интерпретация.
