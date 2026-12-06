@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "id": "agentos",
+  "title": "AgentOS",
+  "version": "0.1.0",
+  "description": "Статус: интерактивный UI-прототип, без работающего агентного ядра и внешних коннекторов. Не production-ready. Данные не отправляются наружу; настройки в preview не сохраняются. Метрики токенов — ручной калькулятор, не телеметрия.",
+  "subtitle": null,
+  "tags": [
+    "HTML"
+  ],
+  "visibility": "public",
+  "publication": "publish_on_merge",
+  "public_private_approved": false,
+  "display_mode": "diagram",
+  "status": "Черновик — ожидает проверки",
+  "repo_url": "https://github.com/musikfed/agentos",
+  "screenshots": [],
+  "cover": "vitrine/generated/cover.svg",
+  "cover_type": "schematic-not-screenshot",
+  "screenshot_source": "not-available"
+}
