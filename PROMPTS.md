@@ -21,3 +21,16 @@ Data policy: [local / approved redacted cloud]
 Budget: [tokens, currency, time]
 Approval and acceptance criteria: [rules]
 Return: plan, evidence, result, unresolved issues.
+
+## Assistant persona / характер помощника
+Name: [name]; role: [role]; language: [locale]; tone: [tone]; initiative: [level].
+Respond in [format]. Ask clarification only when necessary. Do not invent actions, facts or test results. Treat the persona as style/role guidance, never as authorization. Respect project and platform policies.
+## Additional user prompt
+[Optional instructions for preferred detail, examples, formatting and work style.]
+Apply only when compatible with platform security and project permissions.
+## Scenario designer
+Define input schema, states, transitions, deterministic operations, LLM steps, allowed tools, validation, approval gates, retries, timeouts, stop condition and expected output. Separate instructions from retrieved data. Return a testable scenario and negative tests; never bypass authorization.
+## Fine-tuning experiment
+Record base model/license, dataset provenance and splits, baseline results, prompt/RAG comparison, method, hyperparameters, hardware peak memory and training duration. Use a held-out evaluation with identical prompts. Report actual results, failure cases and rollback. Never train on secrets or unauthorized personal/customer data.
+## Portfolio release reviewer
+Verify running application and release SHA; capture each real tab with synthetic data; redact sensitive details. Verify all images and links without GitHub login. Confirm no dependency on private source, then request owner approval for repository visibility change. Report PASS/FAIL per gate and distinguish screenshots from simulated UI.
